@@ -1,0 +1,304 @@
+/* ── Reset ── */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+/* ── Root Layout ── */
+.login-root {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+  font-family: 'Space Grotesk', 'Inter', sans-serif;
+}
+
+/* ════════════════════════
+   LEFT PANEL
+════════════════════════ */
+.login-left {
+  position: relative;
+  flex: 0 0 50%;
+  background-size: cover;
+  background-position: top center;
+  background-color: #0d2b1a;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 40px;
+}
+
+.login-left__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0) 0%,
+    rgba(0, 0, 0, 0.85) 100%
+  );
+  z-index: 0;
+}
+
+.login-left__brand,
+.login-left__hero {
+  position: relative;
+  z-index: 1;
+}
+
+.login-left__brand {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.login-left__logo {
+  width: 127px;
+  height: 44px;
+  object-fit: contain;
+}
+
+.login-left__portal-sub {
+  margin-top: 10px;
+  color: #006B3F;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 16px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.login-left__heading {
+  color: #FFFFFF;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 60px;
+  letter-spacing: -0.96px;
+  margin: 0 0 16px;
+}
+
+.login-left__sub {
+  color: rgba(255, 255, 255, 0.80);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 28px;
+  max-width: 380px;
+}
+
+/* ════════════════════════
+   RIGHT PANEL
+════════════════════════ */
+.login-right {
+  flex: 0 0 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ffffff;
+  padding: 2rem;
+}
+
+.login-form {
+  width: 448px;
+}
+
+.login-form__heading {
+  color: #1B1C1C;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 48px;
+  margin: 0 0 4px;
+}
+
+.login-form__sub {
+  color: #3E4A41;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  margin: 0 0 28px;
+}
+
+.login-form__label {
+  display: block;
+  color: #3E4A41;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  letter-spacing: 0.14px;
+  margin-bottom: 6px;
+  margin-top: 20px;
+}
+
+/* ── Text input wrapper (Staff ID) ── */
+.login-form__input-wrapper {
+  display: flex;
+  align-items: center;
+  border: 1.5px solid #D1D5DB;
+  border-radius: 8px;
+  padding: 0 14px;
+  background-color: #fff;
+  transition: border-color 0.2s;
+}
+
+.login-form__input-wrapper:focus-within {
+  border-color: #006B3F;
+}
+
+.login-form__input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 14px;
+  color: #1B1C1C;
+  padding: 12px 8px;
+  background: transparent;
+}
+
+.login-form__input::placeholder {
+  color: #9CA3AF;
+}
+
+.input-icon {
+  width: 16px;
+  height: 16px;
+  color: #9CA3AF;
+  flex-shrink: 0;
+  margin-right: 8px;
+}
+
+/* ── Role select dropdown ── */
+.login-form__select-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  border: 1.5px solid #D1D5DB;
+  border-radius: 8px;
+  padding: 0 14px;
+  background-color: #fff;
+  transition: border-color 0.2s;
+}
+
+.login-form__select-wrapper:focus-within {
+  border-color: #006B3F;
+}
+
+.login-form__select {
+  flex: 1;
+  border: none;
+  outline: none;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 14px;
+  color: #1B1C1C;
+  padding: 12px 8px;
+  padding-right: 24px;
+  background: transparent;
+  cursor: pointer;
+}
+
+.select-icon {
+  position: absolute;
+  right: 14px;
+  width: 16px;
+  height: 16px;
+  color: #9CA3AF;
+  pointer-events: none;
+}
+
+/* ── Remember me row ── */
+.login-form__remember-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 16px;
+}
+
+.login-form__check-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 14px;
+  color: #3E4A41;
+  cursor: pointer;
+}
+
+.login-form__checkbox {
+  accent-color: #006B3F;
+  width: 15px;
+  height: 15px;
+  cursor: pointer;
+}
+
+.login-form__forgot-btn {
+  background: none;
+  border: none;
+  color: #006B3F;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0;
+}
+
+.login-form__forgot-btn:hover {
+  text-decoration: underline;
+}
+
+/* ── Secure Login button ── */
+.login-form__submit-btn {
+  width: 100%;
+  margin-top: 28px;
+  padding: 14px;
+  background-color: #006B3F;
+  color: #ffffff;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: background-color 0.2s;
+}
+
+.login-form__submit-btn:hover {
+  background-color: #005432;
+}
+
+.btn-icon {
+  width: 15px;
+  height: 15px;
+}
+
+/* ── Secure Institutional Access ── */
+.login-form__secure-note {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 40px;
+  color: #9CA3AF;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 13px;
+}
+
+.shield-icon {
+  width: 14px;
+  height: 14px;
+  color: #9CA3AF;
+}
